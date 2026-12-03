@@ -40,11 +40,12 @@ Esta clasificación es una valoración nuestra, sin un estudio de la competencia
 
 ## Integraciones
 
-| Integración | Estado a 2 de diciembre de 2026 |
+| Integración | Estado a 3 de diciembre de 2026 |
 |---|---|
 | **Web de la inmobiliaria** (WordPress) | **Funciona.** Desde el 19 de noviembre se publica, actualiza y retira cada anuncio desde el CRM, y el orden de las fotos y la portada se han comprobado en la web real. Cada cambio lo hace el asesor: el CRM no lo sincroniza solo. |
-| **Fotocasa** | **Activada, en puesta en marcha.** Los envíos están encendidos desde el 26 de noviembre en la primera oficina. En el último registro faltaba completar la prueba con un primer encargo real: alta, fotos, enlace, cambio de precio y retirada. Cada oficina necesita su propia clave de Fotocasa, y las demás se activarán cuando la tengan. |
-| **GoHighLevel** | **Conexión construida; no comprobada en esta revisión.** Los contactos de GoHighLevel llegan como leads con su origen y su campaña, y el CRM avisa si un cambio queda pendiente de enviar de vuelta. El módulo de Leads se activa por empresa. Esta revisión no ha comprobado si está recibiendo contactos ahora mismo. |
+| **Fotocasa** | **Funciona.** Confirmada en funcionamiento: se publica, actualiza y retira cada anuncio desde el CRM. Cada oficina conecta su propia cuenta de Fotocasa. |
+
+Mensaje para el vídeo y la web: «Publica tus inmuebles en tu web (WordPress) y en Fotocasa desde el propio CRM».
 
 ## Cómo se muestra la afinidad del cruce
 
